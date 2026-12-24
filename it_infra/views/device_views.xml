@@ -115,7 +115,8 @@
         <field name="context">{'search_default_filter_state': True }</field>
         <field
             name="domain"
-        >[('device_category_id', 'child_of', %(it_infra.device_category_printer)d)]</field>
+            eval="[('device_category_id', 'child_of', ref('it_infra.device_category_printer'))]"
+        />
     </record>
 
     <!-- WINDOW ACTION -->
@@ -125,6 +126,7 @@
         <field name="view_mode">list,form</field>
         <field
             name="domain"
-        >[('device_category_id', 'child_of', %(it_infra.device_category_scanner)d)]</field>
+            eval="[('device_category_id', 'child_of', ref('it_infra.device_category_scanner'))]"
+        />
     </record>
 </odoo>
