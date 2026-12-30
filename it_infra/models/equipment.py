@@ -21,9 +21,9 @@ class Equipment(models.Model):
     @api.constrains("stock_number")
     def _check_stock_number(self):
         for rec in self:
-            if rec.stock_number and len(rec.stock_number) != 4:
+            if rec.stock_number and len(rec.stock_number) not in (3, 4):
                 raise exceptions.ValidationError(
-                    self.env._("Stock number must be 4 characters.")
+                    self.env._("Stock number must be 3 or 4 characters.")
                 )
 
     __check_doc_number_re = re.compile(r"([0-9]{3}\-[A-Za-z]{3}\-[0-9]{4})$")
@@ -63,7 +63,7 @@ class Equipment(models.Model):
 
     description = fields.Text()
 
-    stock_number = fields.Char(help="Format: XXXX (For example: 1234)")
+    stock_number = fields.Char(help="Format: XXX or XXXX (For example: 123 or 1234)")
 
     hostname = fields.Char()
 

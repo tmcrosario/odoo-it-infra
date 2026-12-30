@@ -346,8 +346,8 @@ msgstr "Formato: XXX-AAA-YYYY (Por ejemplo: 123-ABC-2014)"
 #: model:ir.model.fields,help:it_infra.field_it_infra_network_device__stock_number
 #: model:ir.model.fields,help:it_infra.field_it_infra_server__stock_number
 #: model:ir.model.fields,help:it_infra.field_it_infra_workstation__stock_number
-msgid "Format: XXXX (For example: 1234)"
-msgstr "Formato: XXXX (Por ejemplo: 1234)"
+msgid "Format: XXX or XXXX (For example: 123 or 1234)"
+msgstr "Formato: XXX o XXXX (Por ejemplo: 123 o 1234)"
 
 #. module: it_infra
 #: model:ir.model.fields,field_description:it_infra.field_it_infra_provider__gateway
@@ -841,8 +841,8 @@ msgstr "Nº de Inventario"
 #. module: it_infra
 #. odoo-python
 #: code:addons/it_infra/models/equipment.py:0
-msgid "Stock number must be 4 characters."
-msgstr "El número de stock debe tener 4 caracteres."
+msgid "Stock number must be 3 or 4 characters."
+msgstr "El número de stock debe tener 3 o 4 caracteres."
 
 #. module: it_infra
 #: model:ir.model.fields.selection,name:it_infra.selection__it_infra_computer__state__stored

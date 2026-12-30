@@ -30,7 +30,7 @@
         <field name="name">Tóners</field>
     </record>
 
-    <!-- Workstations (stock_number must be exactly 4 chars). -->
+    <!-- Workstations (stock_number takes 3 or 4 chars). -->
     <record id="demo_ws_pc01" model="it_infra.workstation">
         <field name="name">PC-01 Mesa de Entradas</field>
         <field name="username">aquijano</field>
@@ -219,7 +219,7 @@
         <field name="name">Cableado</field>
     </record>
 
-    <!-- Workstations: stock_number exactly 4 chars; name/ip/hostname unique. -->
+    <!-- Workstations: stock_number of 4 chars; name/ip/hostname unique. -->
     <record id="demo_ws_pc03" model="it_infra.workstation">
         <field name="name">PC-03 Tesorería</field>
         <field name="username">dtoboso</field>
